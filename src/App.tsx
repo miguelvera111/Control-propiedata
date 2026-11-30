@@ -1,4 +1,4 @@
-mport React, { useState, useMemo, useRef } from 'react';
+import React, { useState, useMemo, useRef } from 'react';
 import {
   Home,
   Trees,
